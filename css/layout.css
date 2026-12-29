@@ -148,9 +148,14 @@
   flex-shrink: 0;
 }
 
-.logo-lockup svg {
-  width: 34px;
-  height: 34px;
+.logo-lockup svg,
+.logo-lockup .brand-logo-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  object-fit: cover;
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-sm);
   flex-shrink: 0;
 }
 
@@ -881,9 +886,13 @@
   font-size: 0.96rem;
 }
 
-.sig-chip svg {
-  width: 24px;
-  height: 24px;
+.sig-chip svg,
+.sig-chip .brand-logo-img {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
 }
 
 /* ---------- Footer ---------- */
