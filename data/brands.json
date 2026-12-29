@@ -1,31 +1,28 @@
 {
   "caseStudy": {
-    "badge": "Case Real #01",
-    "client": "Americar Veículos",
-    "location": "Cavalhada · Porto Alegre/RS · Desde 1996",
-    "liveUrl": "https://seytanir.github.io/americar-porto-alegre/",
-    "oldUrl": "https://www.americarportoalegre.com.br/",
-    "lightImage": "./assets/case-americar-light.png",
-    "darkImage": "./assets/case-americar-dark.png",
-    "summary": "Pegamos um site real rodando em sistema antigo (Revenda Mais), extraímos e limpamos os 56 veículos reais (35 carros e 21 motos), padronizamos fotos e entregamos uma vitrine pronta para converter pelo WhatsApp.",
+    "badge": "Antes & Depois",
+    "client": "Exemplo Demonstrativo",
+    "lightImage": "./assets/demo-redesign-light.svg",
+    "darkImage": "./assets/demo-redesign-dark.svg",
+    "summary": "Veja na prática o que muda quando pegamos um site antigo e reconstruímos a experiência pensando em velocidade, clareza e conversão no celular.",
     "metrics": [
-      { "value": "56", "label": "veículos reais importados" },
       { "value": "2 temas", "label": "claro e escuro nativos" },
-      { "value": "0", "label": "erros de layout no celular" }
+      { "value": "Mobile-first", "label": "leitura limpa no celular" },
+      { "value": "WhatsApp", "label": "contato em 1 toque" }
     ],
     "before": [
-      "Fotos misturando vertical e horizontal com buracos brancos enormes na grade",
+      "Fotos desalinhadas misturando vertical e horizontal com buracos na grade",
       "Barra flutuante de redes sociais cobrindo botões e texto no celular",
-      "Scripts/ícones dando erro 404, botão sobreposto e link do Instagram quebrado",
-      "Descrições coladas com hashtags e '?' no lugar de emojis",
-      "Página de financiamento já abrindo pedindo CPF, RG e nome dos pais"
+      "Scripts e ícones com erro 404, botões sobrepostos e links quebrados",
+      "Descrições poluídas com hashtags e caracteres quebrados",
+      "Formulários longos pedindo dados sensíveis logo na primeira etapa"
     ],
     "after": [
-      "Grade padronizada 4:3 com galeria em tela cheia e fallback para anúncios sem foto",
+      "Grade padronizada 4:3 com galeria fluida e fallback para itens sem foto",
       "100% responsivo no mobile, rápido no 4G e com alternância Claro / Escuro",
-      "Contatos, horários e links padronizados (sem erros ou páginas quebradas)",
-      "Opcionais organizados em tags e cotação real de promissória destacada",
-      "Simulador rápido sem CPF e avaliação do usado direto para o WhatsApp"
+      "Contatos, horários e links revisados (sem erros ou páginas quebradas)",
+      "Informações e diferenciais organizados de forma clara e escaneável",
+      "Simulação simples sem CPF e contato direto pronto para o WhatsApp"
     ]
   },
   "brandOrder": ["fachada", "lume", "virada"],
@@ -44,7 +41,7 @@
       "logoImage": "./assets/logo-fachada.png",
       "heroImageAlt": "Fachada moderna ao entardecer com iluminação âmbar acolhedora",
       "primaryCta": "Quero ver meu site renovado",
-      "secondaryCta": "Ver case Americar",
+      "secondaryCta": "Ver Antes & Depois",
       "toneBadge": "Tom direto · Foco em volume e lojistas",
       "palette": [
         { "name": "Âmbar", "hex": "#E85D04" },
@@ -160,7 +157,7 @@
       "logoImage": "./assets/logo-lume.png",
       "heroImageAlt": "Estúdio arquitetônico minimalista com contraste de luz natural e azul cobalto",
       "primaryCta": "Solicitar uma prévia curada",
-      "secondaryCta": "Explorar o case Americar",
+      "secondaryCta": "Ver Antes & Depois",
       "toneBadge": "Tom editorial · Foco em ticket mais alto",
       "palette": [
         { "name": "Azul Cobalto", "hex": "#1D4ED8" },
@@ -276,7 +273,7 @@
       "logoImage": "./assets/logo-virada.png",
       "heroImageAlt": "Smartphone e notebook em composição escura com acento verde esmeralda",
       "primaryCta": "Quero testar a virada no meu site",
-      "secondaryCta": "Ver Antes & Depois real",
+      "secondaryCta": "Ver Antes & Depois",
       "toneBadge": "Tom pragmático · Foco em quebra de objeção",
       "palette": [
         { "name": "Esmeralda", "hex": "#0F9D68" },
@@ -365,7 +362,7 @@
       "faq": [
         { "q": "E se eu olhar a prévia e não quiser fechar?", "a": "Sem problema nenhum. A demonstração é removida do ar e você não paga nada." },
         { "q": "A prévia fica aparecendo no Google como site duplicado?", "a": "Não. Ela sobe protegida com noindex/nofollow, apenas para quem recebe o link direto." },
-        { "q": "Vocês atendem só loja de carros?", "a": "Não! Começamos com o case automotivo da Americar, mas o processo funciona para qualquer empresa com site antigo (clínicas, serviços, lojas, restaurantes)." },
+        { "q": "Vocês atendem só loja de carros?", "a": "Não! Atendemos qualquer empresa que tenha um site antigo — revendas de veículos, clínicas, escritórios, restaurantes, oficinas e comércios locais." },
         { "q": "Consigo continuar usando meu sistema atual de estoque?", "a": "Sim. Se o seu sistema liberar feed XML/JSON ou API, integramos para você não ter trabalho dobrado." }
       ],
       "compare": {

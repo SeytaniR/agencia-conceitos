@@ -58,22 +58,18 @@ export function renderBrandLanding(brand, caseStudy, currentTheme) {
       .join("");
   }
 
-  // Case Americar
+  // Exemplo Antes & Depois
   setText("case-badge", caseStudy.badge);
   setText("case-summary", caseStudy.summary);
   const caseImg = document.getElementById("case-preview-img");
   const previewMode = currentTheme === "dark" ? "dark" : "light";
   if (caseImg) {
     caseImg.src = previewMode === "dark" ? caseStudy.darkImage : caseStudy.lightImage;
-    caseImg.alt = `Preview real do redesign da ${caseStudy.client} no modo ${previewMode === "dark" ? "escuro" : "claro"}`;
+    caseImg.alt = `Exemplo demonstrativo de redesign no modo ${previewMode === "dark" ? "escuro" : "claro"}`;
   }
   document.querySelectorAll("[data-case-mode]").forEach((btn) => {
     btn.classList.toggle("is-active", btn.getAttribute("data-case-mode") === previewMode);
   });
-  const caseLiveLink = document.getElementById("case-live-link");
-  const caseOldLink = document.getElementById("case-old-link");
-  if (caseLiveLink) caseLiveLink.href = caseStudy.liveUrl;
-  if (caseOldLink) caseOldLink.href = caseStudy.oldUrl;
 
   const caseMetrics = document.getElementById("case-metrics");
   if (caseMetrics) {
