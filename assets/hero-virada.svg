@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Composição contemporânea Virada Digital">
+  <defs>
+    <linearGradient id="bgVirada" x1="0" y1="0" x2="1" y2="0.9">
+      <stop offset="0%" stop-color="#080e0c"/>
+      <stop offset="52%" stop-color="#0b1511"/>
+      <stop offset="100%" stop-color="#0d1e17"/>
+    </linearGradient>
+    <radialGradient id="emeraldGlow" cx="76%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.32"/>
+      <stop offset="48%" stop-color="#0f9d68" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0f9d68" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="deviceGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c2a24"/>
+      <stop offset="100%" stop-color="#0b120f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bgVirada)"/>
+  <rect width="1600" height="900" fill="url(#emeraldGlow)"/>
+  <!-- Camadas diagonais representando Antes -> Depois -->
+  <polygon points="880,690 1230,150 1350,150 1000,690" fill="#10b981" opacity="0.06"/>
+  <polygon points="1030,720 1380,180 1470,180 1120,720" fill="#10b981" opacity="0.09"/>
+  <!-- Moldura desktop minimalista ao fundo -->
+  <rect x="1035" y="210" width="510" height="330" rx="20" fill="url(#deviceGlass)" stroke="#34d399" stroke-opacity="0.28" stroke-width="2"/>
+  <rect x="1062" y="246" width="456" height="266" rx="10" fill="#07100c"/>
+  <rect x="1090" y="274" width="160" height="14" rx="7" fill="#10b981" opacity="0.45"/>
+  <rect x="1090" y="302" width="230" height="10" rx="5" fill="#e2e8f0" opacity="0.16"/>
+  <rect x="1090" y="340" width="126" height="128" rx="10" fill="#14231d"/>
+  <rect x="1232" y="340" width="126" height="128" rx="10" fill="#14231d"/>
+  <rect x="1374" y="340" width="118" height="128" rx="10" fill="#14231d"/>
+  <!-- Smartphone destacado a frente -->
+  <rect x="945" y="295" width="198" height="398" rx="30" fill="#0c1411" stroke="#10b981" stroke-opacity="0.65" stroke-width="2.5"/>
+  <rect x="961" y="317" width="166" height="354" rx="20" fill="#07100c"/>
+  <rect x="1014" y="328" width="60" height="8" rx="4" fill="#1f2f28"/>
+  <rect x="980" y="362" width="128" height="118" rx="12" fill="#0f231a"/>
+  <rect x="996" y="384" width="68" height="10" rx="5" fill="#34d399" opacity="0.65"/>
+  <rect x="996" y="404" width="94" height="8" rx="4" fill="#e2e8f0" opacity="0.24"/>
+  <rect x="980" y="498" width="128" height="62" rx="10" fill="#12201a"/>
+  <rect x="980" y="576" width="128" height="38" rx="10" fill="#10b981" opacity="0.88"/>
+  <!-- Base escura -->
+  <line x1="780" y1="696" x2="1600" y2="696" stroke="#10b981" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- Escurecimento suave a esquerda -->
+  <linearGradient id="leftFadeV" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#080e0c" stop-opacity="1"/>
+    <stop offset="50%" stop-color="#080e0c" stop-opacity="0.92"/>
+    <stop offset="78%" stop-color="#080e0c" stop-opacity="0.06"/>
+  </linearGradient>
+  <rect width="1600" height="900" fill="url(#leftFadeV)"/>
+</svg>

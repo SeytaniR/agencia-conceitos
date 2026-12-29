@@ -1,0 +1,386 @@
+{
+  "caseStudy": {
+    "badge": "Case Real #01",
+    "client": "Americar Veículos",
+    "location": "Cavalhada · Porto Alegre/RS · Desde 1996",
+    "liveUrl": "https://seytanir.github.io/americar-porto-alegre/",
+    "oldUrl": "https://www.americarportoalegre.com.br/",
+    "lightImage": "./assets/case-americar-light.png",
+    "darkImage": "./assets/case-americar-dark.png",
+    "summary": "Pegamos um site real rodando em sistema antigo (Revenda Mais), extraímos e limpamos os 56 veículos reais (35 carros e 21 motos), padronizamos fotos e entregamos uma vitrine pronta para converter pelo WhatsApp.",
+    "metrics": [
+      { "value": "56", "label": "veículos reais importados" },
+      { "value": "2 temas", "label": "claro e escuro nativos" },
+      { "value": "0", "label": "erros de layout no celular" }
+    ],
+    "before": [
+      "Fotos misturando vertical e horizontal com buracos brancos enormes na grade",
+      "Barra flutuante de redes sociais cobrindo botões e texto no celular",
+      "Scripts/ícones dando erro 404, botão sobreposto e link do Instagram quebrado",
+      "Descrições coladas com hashtags e '?' no lugar de emojis",
+      "Página de financiamento já abrindo pedindo CPF, RG e nome dos pais"
+    ],
+    "after": [
+      "Grade padronizada 4:3 com galeria em tela cheia e fallback para anúncios sem foto",
+      "100% responsivo no mobile, rápido no 4G e com alternância Claro / Escuro",
+      "Contatos, horários e links padronizados (sem erros ou páginas quebradas)",
+      "Opcionais organizados em tags e cotação real de promissória destacada",
+      "Simulador rápido sem CPF e avaliação do usado direto para o WhatsApp"
+    ]
+  },
+  "brandOrder": ["fachada", "lume", "virada"],
+  "brands": {
+    "fachada": {
+      "key": "fachada",
+      "number": "01",
+      "name": "Fachada Digital",
+      "shortName": "Fachada",
+      "lineLabel": "Direto, comercial e acessível",
+      "tagline": "Sua vitrine nova na internet, pronta para vender no celular.",
+      "heroEyebrow": "Redesign para comércios e empresas locais",
+      "heroTitle": "Transformamos sites antigos em vitrines prontas para vender no celular.",
+      "heroSubtitle": "Todo lojista sabe que uma fachada bem cuidada atrai mais cliente. Nós cuidamos da fachada digital da sua empresa: baixamos seus dados atuais, reconstruímos o visual em modo claro e escuro e te mostramos o link funcionando antes de fechar.",
+      "heroImage": "./assets/hero-fachada.svg",
+      "heroImageAlt": "Fachada moderna ao entardecer com iluminação âmbar acolhedora",
+      "primaryCta": "Quero ver meu site renovado",
+      "secondaryCta": "Ver case Americar",
+      "toneBadge": "Tom direto · Foco em volume e lojistas",
+      "palette": [
+        { "name": "Âmbar", "hex": "#E85D04" },
+        { "name": "Grafite", "hex": "#141312" },
+        { "name": "Papel Quente", "hex": "#F9F7F4" }
+      ],
+      "typographyLabel": "Space Grotesk + Inter",
+      "footerSignatureLabel": "Desenvolvido por Fachada Digital",
+      "stats": [
+        { "value": "Prévia real", "label": "com os dados da sua loja" },
+        { "value": "Mobile-first", "label": "pensado para quem vem do WhatsApp" },
+        { "value": "Claro & Escuro", "label": "visual atual em qualquer aparelho" }
+      ],
+      "story": {
+        "eyebrow": "Nossa História",
+        "title": "Porque uma empresa boa não pode ter uma fachada parada no tempo.",
+        "paragraphs": [
+          "A Fachada Digital nasceu reparando em algo comum em toda cidade: lojas tradicionais, oficinas, clínicas e revendas excelentes perdendo cliente todo dia porque o site abria quebrado ou lento no celular.",
+          "Como a maioria dos donos evita reformar o site por medo de orçamento caro e meses de espera, criamos um jeito mais simples: primeiro montamos uma versão nova usando os dados reais da empresa. Você abre no celular, testa tudo e só decide depois."
+        ],
+        "whatsappPitch": "Fala [Nome], tudo bem? Vi o site atual da [Empresa] e percebi que no celular ele acaba perdendo força. Como aqui na Fachada Digital trabalhamos refazendo vitrines de empresas locais, montei uma prévia real já com os produtos e contatos de vocês — em tema claro e escuro. Posso te mandar o link pra dar uma olhada sem compromisso?"
+      },
+      "steps": [
+        {
+          "num": "01",
+          "title": "Você manda seu endereço",
+          "desc": "Analisamos seu site atual, puxamos textos, catálogo e fotos reais que já pertencem à sua empresa."
+        },
+        {
+          "num": "02",
+          "title": "Reconstruímos a vitrine",
+          "desc": "Layout limpo, modo claro e escuro, botões diretos para o WhatsApp e navegação fluida no celular."
+        },
+        {
+          "num": "03",
+          "title": "Aprova e vai pro ar",
+          "desc": "Você testa o link no próprio telefone. Se gostar, publicamos no seu domínio e ajustamos os detalhes."
+        }
+      ],
+      "deliverables": [
+        { "title": "Visual novo sem cara de modelo velho", "desc": "Cores alinhadas à sua marca e leitura confortável no claro e no escuro." },
+        { "title": "Feito primeiro para o celular", "desc": "Sem texto cortado, sem barra flutuante atrapalhando e carregamento leve no 4G." },
+        { "title": "Botão direto para o WhatsApp", "desc": "Cada produto ou serviço já abre conversa pronta com o que o cliente escolheu." },
+        { "title": "Catálogo ou estoque organizado", "desc": "Fotos na mesma proporção, filtros práticos e busca que realmente encontra." },
+        { "title": "Localização, horários e redes certos", "desc": "Mapa integrado, rotas no Waze/Google Maps e fim dos links quebrados." },
+        { "title": "Pronto para crescer depois", "desc": "Quando precisar, dá para plugar painel admin ou sincronizar estoque automático." }
+      ],
+      "plans": [
+        {
+          "name": "Vitrine Express",
+          "price": "Sob consulta",
+          "badge": "Entrada rápida",
+          "desc": "Ideal para empresas de serviço, clínicas e negócios que precisam renovar a presença já.",
+          "items": [
+            "Site institucional moderno em página única ou seções",
+            "Temas claro e escuro + 100% responsivo",
+            "Botões de WhatsApp, mapa e horários revisados",
+            "Publicação no seu domínio"
+          ]
+        },
+        {
+          "name": "Vitrine Completa",
+          "price": "Mais escolhido",
+          "badge": "Recomendado",
+          "featured": true,
+          "desc": "Para revendas, imobiliárias e lojas com catálogo real de produtos ou veículos.",
+          "items": [
+            "Tudo da Vitrine Express + importação do catálogo real",
+            "Filtros, busca, favoritos e comparador",
+            "Simulador ou formulário enxuto direto pro WhatsApp",
+            "Ajustes pós-entrega com acompanhamento próximo"
+          ]
+        },
+        {
+          "name": "Sob Medida + Manutenção",
+          "price": "Mensalidade opcional",
+          "badge": "Escala",
+          "desc": "Para quem prefere delegar atualizações contínuas e automações de estoque.",
+          "items": [
+            "Hospedagem rápida e suporte direto pelo WhatsApp",
+            "Atualizações periódicas de catálogo e campanhas",
+            "Integração via feed XML/API ou painel admin próprio"
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Preciso pagar alguma coisa antes de ver como vai ficar?", "a": "Não. A gente prepara uma prévia real para você testar no celular e no computador antes de decidir fechar." },
+        { "q": "Vou perder o meu domínio atual (.com.br)?", "a": "De jeito nenhum. O novo site entra no mesmo endereço que seus clientes já conhecem." },
+        { "q": "Como ficam as atualizações do meu estoque ou preços?", "a": "Conversamos na aprovação: podemos sincronizar com o sistema que você já usa (feed XML/API), atualizar sob demanda ou criar um painel simples." },
+        { "q": "Funciona bem para quem entra pelo Instagram ou WhatsApp?", "a": "Sim — esse é o foco principal. Os links abrem rápido no celular e já direcionam para conversa pronta no WhatsApp." }
+      ],
+      "compare": {
+        "audience": "Lojas locais, revendas, oficinas, restaurantes",
+        "ticket": "Acessível / médio (foco em volume)",
+        "audioTest": "Excelente — todo mundo entende 'Fachada Digital'",
+        "memorability": "Alta pela analogia imediata com loja física",
+        "visual": "Quente, comercial e pé no chão (Âmbar + Grafite)",
+        "strengths": ["Quebra objeção cultural rápido", "Fácil de explicar por áudio no WhatsApp", "Excelente para comércio de bairro e varejo"],
+        "tradeoff": "Soa menos 'boutique/luxo' se quiser vender projetos acima de R$ 8k–15k."
+      }
+    },
+    "lume": {
+      "key": "lume",
+      "number": "02",
+      "name": "Lume Studio",
+      "shortName": "Lume",
+      "lineLabel": "Estúdio boutique e premium",
+      "tagline": "Sua empresa evoluiu. Seu site precisa acompanhar.",
+      "heroEyebrow": "Estúdio independente de redesign web",
+      "heroTitle": "Sua empresa evoluiu. Seu site precisa acompanhar.",
+      "heroSubtitle": "Redesenho autoral para marcas consolidadas que merecem presença digital à altura do serviço que entregam. Tipografia editorial, alternância nativa claro/escuro e engenharia leve para celular e desktop.",
+      "heroImage": "./assets/hero-lume.svg",
+      "heroImageAlt": "Estúdio arquitetônico minimalista com contraste de luz natural e azul cobalto",
+      "primaryCta": "Solicitar uma prévia curada",
+      "secondaryCta": "Explorar o case Americar",
+      "toneBadge": "Tom editorial · Foco em ticket mais alto",
+      "palette": [
+        { "name": "Azul Cobalto", "hex": "#1D4ED8" },
+        { "name": "Ardósia", "hex": "#090D16" },
+        { "name": "Branco Frio", "hex": "#F5F7FA" }
+      ],
+      "typographyLabel": "Newsreader + Plus Jakarta Sans",
+      "footerSignatureLabel": "Design & código por Lume Studio",
+      "stats": [
+        { "value": "Editorial", "label": "direção de arte para cada nicho" },
+        { "value": "Claro & Escuro", "label": "contraste pensado como assinatura" },
+        { "value": "Sob medida", "label": "código leve, rápido e durável" }
+      ],
+      "story": {
+        "eyebrow": "Manifesto",
+        "title": "Lume significa luz — revelar o valor que a sua marca já construiu.",
+        "paragraphs": [
+          "Não trabalhamos com pacotes enlatados nem promessas genéricas de agência. Muitos negócios com décadas de reputação têm sites escuros, confusos e mal resolvidos que diminuem a confiança antes mesmo da primeira conversa.",
+          "Nosso nome vem de lume: trazer clareza, proporção e ritmo para aquilo que sua empresa já faz bem. Antes de assinar qualquer contrato, apresentamos um protótipo real com o seu próprio conteúdo — em modo claro, escuro e mobile — para que a decisão seja baseada no que você vê."
+        ],
+        "whatsappPitch": "Olá, [Nome]. Tudo bem? Acompanho o trabalho da [Empresa] e notei que a presença digital atual já não reflete a qualidade do que vocês entregam. No Lume Studio, redesenhamos um conceito exclusivo com o conteúdo real da loja — em tema claro, escuro e adaptado para celular. Gostaria de receber o link privado para avaliar?"
+      },
+      "steps": [
+        {
+          "num": "01",
+          "title": "Curadoria e diagnóstico",
+          "desc": "Mapeamos falhas visuais, fricções de contato e tudo o que hoje diminui o valor percebido da marca."
+        },
+        {
+          "num": "02",
+          "title": "Protótipo autoral ao vivo",
+          "desc": "Desenvolvemos uma nova interface completa com seus produtos, identidade e modo claro/escuro."
+        },
+        {
+          "num": "03",
+          "title": "Refino e publicação",
+          "desc": "Ajustamos cada detalhe tipográfico e funcional junto com você antes de publicar no domínio oficial."
+        }
+      ],
+      "deliverables": [
+        { "title": "Direção visual sob medida", "desc": "Cada setor recebe paleta, hierarquia e fotografia coerentes com seu público." },
+        { "title": "Experiência nativa claro/escuro", "desc": "Tokens semânticos cuidados para manter contraste e elegância nos dois modos." },
+        { "title": "Curadoria e limpeza de dados", "desc": "Normalização de títulos, imagens, opcionais e informações de contato inconsistentes." },
+        { "title": "Performance real no mobile", "desc": "Carregamento rápido, animações sutis e arquitetura limpa sem scripts pesados." },
+        { "title": "Fluxos de conversão discretos", "desc": "Simuladores e contatos desenhados para gerar confiança em vez de pressionar o visitante." },
+        { "title": "Evolução planejada", "desc": "Base modular pronta para integrações de catálogo, SEO técnico e painéis próprios." }
+      ],
+      "plans": [
+        {
+          "name": "Redesign Essencial",
+          "price": "Sob consulta",
+          "badge": "Boutique",
+          "desc": "Presença institucional elegante para clínicas, escritórios e marcas locais.",
+          "items": [
+            "Curadoria visual completa e tipografia autoral",
+            "Modo claro e escuro + responsividade integral",
+            "Páginas/seções essenciais e canais revisados",
+            "Entrega pronta no domínio oficial"
+          ]
+        },
+        {
+          "name": "Presença Catálogo",
+          "price": "Mais escolhido",
+          "badge": "Recomendado",
+          "featured": true,
+          "desc": "Para operações com inventário real (automotivo, imobiliário, varejo especializado).",
+          "items": [
+            "Tratamento editorial do catálogo existente",
+            "Busca, filtros, comparação e galerias calibradas",
+            "Simulador/contato direto contextualizado no WhatsApp",
+            "Suporte de lançamento assistido"
+          ]
+        },
+        {
+          "name": "Projeto Exclusivo",
+          "price": "Por escopo",
+          "badge": "Completo",
+          "desc": "Evolução contínua com integração de ERP, painel de gestão e novas páginas.",
+          "items": [
+            "Arquitetura sob demanda e automação de dados",
+            "Painel administrativo enxuto para a equipe",
+            "Acompanhamento mensal de performance e ajustes"
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "Por que mostrar o conceito pronto antes de fechar?", "a": "Porque design bom não se explica em proposta de texto. Avaliar o produto funcionando elimina o risco para ambos os lados." },
+        { "q": "O site funciona tanto em domínio próprio quanto em sistemas existentes?", "a": "Sim. Podemos publicar no seu domínio atual e avaliar integração automática com o ERP ou portal que a empresa já utiliza." },
+        { "q": "Quanto tempo leva após a aprovação?", "a": "A revisão final, ajustes de dados e publicação no domínio costumam ser concluídos em poucos dias úteis." },
+        { "q": "O código fica limpo e fácil de evoluir?", "a": "Totalmente. Estruturamos identidade, dados e interface separados para facilitar manutenção e crescimento futuro." }
+      ],
+      "compare": {
+        "audience": "Clínicas, escritórios, revendas premium, arquitetos",
+        "ticket": "Médio / alto (estúdio boutique)",
+        "audioTest": "Boa — curta e elegante ('Lume Studio')",
+        "memorability": "Muito alta no rodapé e no posicionamento claro/escuro",
+        "visual": "Editorial, arquitetônico e sofisticado (Cobalto + Ardósia)",
+        "strengths": ["Justifica ticket mais alto com naturalidade", "Combina demais com o diferencial claro/escuro", "Assinatura 'Lume Studio' fica linda no rodapé dos clientes"],
+        "tradeoff": "Um pouco mais 'estúdio de design' — pode precisar de fala direta ao abordar lojistas muito tradicionais."
+      }
+    },
+    "virada": {
+      "key": "virada",
+      "number": "03",
+      "name": "Virada Digital",
+      "shortName": "Virada",
+      "lineLabel": "Antes & Depois · Risco zero",
+      "tagline": "Primeiro você vê o seu novo site pronto. Depois você decide.",
+      "heroEyebrow": "O modelo inverso de criação de sites",
+      "heroTitle": "Primeiro você vê o seu novo site pronto. Depois você decide.",
+      "heroSubtitle": "Chega de pagar adiantado por promessas em PDF. Pegamos o site atual da sua empresa, reconstruímos tudo em uma nova versão rápida, clara/escura e pensada para gerar contatos — e mandamos o link para você aprovar sem risco.",
+      "heroImage": "./assets/hero-virada.svg",
+      "heroImageAlt": "Smartphone e desktop em composição escura com acento verde esmeralda",
+      "primaryCta": "Quero testar a virada no meu site",
+      "secondaryCta": "Ver Antes & Depois real",
+      "toneBadge": "Tom pragmático · Foco em quebra de objeção",
+      "palette": [
+        { "name": "Esmeralda", "hex": "#0F9D68" },
+        { "name": "Carbono", "hex": "#0A110E" },
+        { "name": "Branco Neutro", "hex": "#F4F8F6" }
+      ],
+      "typographyLabel": "Outfit + Inter",
+      "footerSignatureLabel": "Virada Digital · Web & Conversão",
+      "stats": [
+        { "value": "R$ 0", "label": "para ver sua prévia funcionando" },
+        { "value": "Antes / Depois", "label": "com seus produtos reais no ar" },
+        { "value": "WhatsApp", "label": "fluxo direto focado em fechar venda" }
+      ],
+      "story": {
+        "eyebrow": "Por que existimos",
+        "title": "A gente inverteu o jogo porque o mercado tradicional cansou o empresário.",
+        "paragraphs": [
+          "Quase todo dono de empresa já passou por isso: pagou caro por um site que demorou meses, ficou preso a uma plataforma travada e no fim não trouxe nem mensagem no WhatsApp.",
+          "A Virada Digital existe para inverter essa lógica. Não vendemos reunião longa nem maquete abstrata: pegamos os dados reais que já estão no seu site antigo, subimos uma demonstração privada com cara de marca grande — e você decide olhando o resultado na palma da mão."
+        ],
+        "whatsappPitch": "Oi [Nome]! Fiz um teste rápido com o site da [Empresa]: subi uma nova versão (com modo claro, escuro e adaptada pro celular) usando os dados reais que já estão no ar hoje. Não tem custo nem compromisso nenhum — só queria te mostrar o Antes e Depois. Posso te enviar o link aqui?"
+      },
+      "steps": [
+        {
+          "num": "01",
+          "title": "Diagnóstico do 'Antes'",
+          "desc": "Listamos o que hoje faz seu visitante fechar a aba: lentidão, mobile quebrado, fotos tortas ou contato difícil."
+        },
+        {
+          "num": "02",
+          "title": "Entrega do 'Depois' ao vivo",
+          "desc": "Subimos uma prévia privada fora do Google (`noindex`) já com seu logo, dados reais, claro/escuro e WhatsApp."
+        },
+        {
+          "num": "03",
+          "title": "Decisão sem pressão",
+          "desc": "Gostou? A gente publica no seu domínio oficial e combina os próximos passos. Não fez sentido? Sem custo."
+        }
+      ],
+      "deliverables": [
+        { "title": "Prévia privada com noindex", "desc": "Link neutro de demonstração fora do Google para você testar com total privacidade." },
+        { "title": "Conversão pensada no celular", "desc": "Botões claros, leitura fácil e caminho curto até o WhatsApp da loja." },
+        { "title": "Fim da fricção em formulários", "desc": "Trocamos cadastros gigantes por simulações simples que geram mais leads." },
+        { "title": "Claro e escuro integrados", "desc": "Interface confortável em qualquer horário e tela, com visual contemporâneo." },
+        { "title": "Comparativo objetivo de ganhos", "desc": "Mostramos ponto a ponto o que foi corrigido em relação ao site anterior." },
+        { "title": "Escala sem retrabalho", "desc": "Pronto para plugar painel próprio ou sincronizar seu sistema atual se quiser evoluir." }
+      ],
+      "plans": [
+        {
+          "name": "Prévia de Demonstração",
+          "price": "Grátis",
+          "badge": "Risco zero",
+          "desc": "Veja a diferença real antes de colocar dinheiro no projeto.",
+          "items": [
+            "Diagnóstico do site atual",
+            "Link privado fora do Google (noindex)",
+            "Visual mobile + desktop com seus dados reais",
+            "Sem compromisso de fechamento"
+          ]
+        },
+        {
+          "name": "Virada Oficial",
+          "price": "Setup único",
+          "badge": "Recomendado",
+          "featured": true,
+          "desc": "Publicação completa do novo site substituindo o antigo.",
+          "items": [
+            "Ajustes finais de texto, links, fotos e redes",
+            "Publicação no seu domínio oficial (.com.br)",
+            "SEO técnico básico e velocidade otimizada",
+            "Suporte direto na virada de chave"
+          ]
+        },
+        {
+          "name": "Plano Evolução",
+          "price": "Mensalidade opcional",
+          "badge": "Crescimento",
+          "desc": "Para manter o site sempre atualizado e integrado à operação.",
+          "items": [
+            "Hospedagem e manutenção contínua",
+            "Atualização recorrente de ofertas e produtos",
+            "Integração com ERP ou painel administrativo"
+          ]
+        }
+      ],
+      "faq": [
+        { "q": "E se eu olhar a prévia e não quiser fechar?", "a": "Sem problema nenhum. A demonstração é removida do ar e você não paga nada." },
+        { "q": "A prévia fica aparecendo no Google como site duplicado?", "a": "Não. Ela sobe protegida com noindex/nofollow, apenas para quem recebe o link direto." },
+        { "q": "Vocês atendem só loja de carros?", "a": "Não! Começamos com o case automotivo da Americar, mas o processo funciona para qualquer empresa com site antigo (clínicas, serviços, lojas, restaurantes)." },
+        { "q": "Consigo continuar usando meu sistema atual de estoque?", "a": "Sim. Se o seu sistema liberar feed XML/JSON ou API, integramos para você não ter trabalho dobrado." }
+      ],
+      "compare": {
+        "audience": "Empresários céticos, leads frios no WhatsApp, PMEs",
+        "ticket": "Médio (fácil de escalar via prospecção ativa)",
+        "audioTest": "Muito forte — passa ação e resultado imediato",
+        "memorability": "Alta — liga direto à história de 'Antes & Depois'",
+        "visual": "Objetivo, confiável e focado em conversão (Esmeralda + Carbono)",
+        "strengths": ["Melhor taxa de resposta em abordagem fria", "Verde esmeralda conversa com WhatsApp e vendas", "Posicionamento de 'risco zero' é o mais forte comercialmente"],
+        "tradeoff": "Um pouco mais 'marketing/vendas' — menos minimalista que Lume Studio."
+      }
+    }
+  },
+  "comparisonRows": [
+    { "key": "audience", "label": "Público ideal" },
+    { "key": "ticket", "label": "Percepção de preço" },
+    { "key": "audioTest", "label": "Teste do áudio no WhatsApp" },
+    { "key": "memorability", "label": "Memorabilidade" },
+    { "key": "visual", "label": "Personalidade visual" }
+  ]
+}

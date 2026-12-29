@@ -1,0 +1,204 @@
+/* ==========================================================================
+   Tokens Multi-Marca: 3 identidades x 2 temas (Light / Dark)
+   ========================================================================== */
+
+:root {
+  --switcher-height: 50px;
+  --header-height: 68px;
+  --container-max: 1240px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 150ms var(--ease-out);
+  --t-med: 240ms var(--ease-out);
+
+  --danger: #dc2626;
+  --danger-soft: rgba(220, 38, 38, 0.09);
+  --ok: #0f9d68;
+  --ok-soft: rgba(15, 157, 104, 0.1);
+}
+
+/* ---------- 01. FACHADA DIGITAL (Âmbar + Grafite quente) ---------- */
+[data-brand="fachada"] {
+  --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --title-weight: 700;
+  --title-tracking: -0.03em;
+  --radius-card: 14px;
+  --radius-btn: 10px;
+  --radius-sm: 8px;
+  --hero-scrim: linear-gradient(96deg, rgba(17, 16, 15, 0.94) 0%, rgba(17, 16, 15, 0.72) 48%, rgba(17, 16, 15, 0.06) 80%, rgba(17, 16, 15, 0.02) 100%);
+  --hero-scrim-mobile: linear-gradient(180deg, rgba(17, 16, 15, 0.86) 0%, rgba(17, 16, 15, 0.92) 60%, rgba(17, 16, 15, 0.98) 100%);
+  --hero-eyebrow: #fdba74;
+}
+
+[data-brand="fachada"][data-theme="light"] {
+  color-scheme: light;
+  --bg: #f9f7f4;
+  --bg-subtle: #f1ede7;
+  --surface: #ffffff;
+  --surface-muted: #f4f0ea;
+  --surface-glass: rgba(249, 247, 244, 0.88);
+  --text: #1c1917;
+  --text-secondary: #57534e;
+  --text-muted: #78716c;
+  --border: #e4ddd3;
+  --border-strong: #d0c6b8;
+  --divider: rgba(28, 25, 23, 0.08);
+  --accent: #e85d04;
+  --accent-hover: #c94e02;
+  --accent-soft: rgba(232, 93, 4, 0.1);
+  --accent-text: #c2410c;
+  --ink-strong: #141312;
+  --shadow-sm: 0 2px 10px rgba(28, 25, 23, 0.06);
+  --shadow-md: 0 14px 32px rgba(28, 25, 23, 0.09);
+  --shadow-lg: 0 24px 60px rgba(28, 25, 23, 0.16);
+  --ring-focus: 0 0 0 3px rgba(232, 93, 4, 0.28);
+}
+
+[data-brand="fachada"][data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #11100f;
+  --bg-subtle: #161412;
+  --surface: #1c1917;
+  --surface-muted: #24201d;
+  --surface-glass: rgba(17, 16, 15, 0.88);
+  --text: #f5f2ed;
+  --text-secondary: #b8b0a6;
+  --text-muted: #8c847a;
+  --border: rgba(255, 247, 237, 0.09);
+  --border-strong: rgba(255, 247, 237, 0.18);
+  --divider: rgba(255, 247, 237, 0.07);
+  --accent: #f97316;
+  --accent-hover: #fb923c;
+  --accent-soft: rgba(249, 115, 22, 0.16);
+  --accent-text: #fdba74;
+  --ink-strong: #f5f2ed;
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.36);
+  --shadow-md: 0 16px 38px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 28px 64px rgba(0, 0, 0, 0.65);
+  --ring-focus: 0 0 0 3px rgba(249, 115, 22, 0.4);
+}
+
+/* ---------- 02. LUME STUDIO (Azul Cobalto + Ardósia Editorial) ---------- */
+[data-brand="lume"] {
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --title-weight: 600;
+  --title-tracking: -0.02em;
+  --radius-card: 10px;
+  --radius-btn: 6px;
+  --radius-sm: 6px;
+  --hero-scrim: linear-gradient(96deg, rgba(7, 10, 18, 0.94) 0%, rgba(7, 10, 18, 0.72) 48%, rgba(7, 10, 18, 0.06) 80%, rgba(7, 10, 18, 0.02) 100%);
+  --hero-scrim-mobile: linear-gradient(180deg, rgba(7, 10, 18, 0.86) 0%, rgba(7, 10, 18, 0.92) 60%, rgba(7, 10, 18, 0.98) 100%);
+  --hero-eyebrow: #93c5fd;
+}
+
+[data-brand="lume"][data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f7fa;
+  --bg-subtle: #ebeff5;
+  --surface: #ffffff;
+  --surface-muted: #f0f3f8;
+  --surface-glass: rgba(245, 247, 250, 0.88);
+  --text: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --border: #dce3ee;
+  --border-strong: #c4cfdf;
+  --divider: rgba(15, 23, 42, 0.08);
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-soft: rgba(29, 78, 216, 0.09);
+  --accent-text: #1d4ed8;
+  --ink-strong: #090d16;
+  --shadow-sm: 0 2px 10px rgba(9, 13, 22, 0.05);
+  --shadow-md: 0 14px 32px rgba(9, 13, 22, 0.08);
+  --shadow-lg: 0 24px 60px rgba(9, 13, 22, 0.15);
+  --ring-focus: 0 0 0 3px rgba(29, 78, 216, 0.25);
+}
+
+[data-brand="lume"][data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #090d16;
+  --bg-subtle: #0e1422;
+  --surface: #121a2b;
+  --surface-muted: #182238;
+  --surface-glass: rgba(9, 13, 22, 0.88);
+  --text: #eef2f8;
+  --text-secondary: #9fb0c8;
+  --text-muted: #7688a3;
+  --border: rgba(226, 232, 240, 0.09);
+  --border-strong: rgba(226, 232, 240, 0.18);
+  --divider: rgba(226, 232, 240, 0.07);
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-soft: rgba(59, 130, 246, 0.16);
+  --accent-text: #93c5fd;
+  --ink-strong: #eef2f8;
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 16px 38px rgba(0, 0, 0, 0.52);
+  --shadow-lg: 0 28px 64px rgba(0, 0, 0, 0.68);
+  --ring-focus: 0 0 0 3px rgba(59, 130, 246, 0.4);
+}
+
+/* ---------- 03. VIRADA DIGITAL (Esmeralda + Carbono) ---------- */
+[data-brand="virada"] {
+  --font-display: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --title-weight: 700;
+  --title-tracking: -0.025em;
+  --radius-card: 18px;
+  --radius-btn: 999px;
+  --radius-sm: 10px;
+  --hero-scrim: linear-gradient(96deg, rgba(8, 14, 12, 0.94) 0%, rgba(8, 14, 12, 0.72) 48%, rgba(8, 14, 12, 0.06) 80%, rgba(8, 14, 12, 0.02) 100%);
+  --hero-scrim-mobile: linear-gradient(180deg, rgba(8, 14, 12, 0.86) 0%, rgba(8, 14, 12, 0.92) 60%, rgba(8, 14, 12, 0.98) 100%);
+  --hero-eyebrow: #6ee7b7;
+}
+
+[data-brand="virada"][data-theme="light"] {
+  color-scheme: light;
+  --bg: #f4f8f6;
+  --bg-subtle: #e9f1ed;
+  --surface: #ffffff;
+  --surface-muted: #edf4f0;
+  --surface-glass: rgba(244, 248, 246, 0.88);
+  --text: #0f1b16;
+  --text-secondary: #43574f;
+  --text-muted: #61786e;
+  --border: #d5e2db;
+  --border-strong: #b9cdc2;
+  --divider: rgba(15, 27, 22, 0.08);
+  --accent: #0f9d68;
+  --accent-hover: #0b8255;
+  --accent-soft: rgba(15, 157, 104, 0.1);
+  --accent-text: #0b7a50;
+  --ink-strong: #0a110e;
+  --shadow-sm: 0 2px 10px rgba(10, 17, 14, 0.05);
+  --shadow-md: 0 14px 32px rgba(10, 17, 14, 0.08);
+  --shadow-lg: 0 24px 60px rgba(10, 17, 14, 0.15);
+  --ring-focus: 0 0 0 3px rgba(15, 157, 104, 0.28);
+}
+
+[data-brand="virada"][data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0a110e;
+  --bg-subtle: #0e1814;
+  --surface: #12201b;
+  --surface-muted: #182a23;
+  --surface-glass: rgba(10, 17, 14, 0.88);
+  --text: #ecfdf5;
+  --text-secondary: #9cb8ac;
+  --text-muted: #729184;
+  --border: rgba(236, 253, 245, 0.09);
+  --border-strong: rgba(236, 253, 245, 0.18);
+  --divider: rgba(236, 253, 245, 0.07);
+  --accent: #10b981;
+  --accent-hover: #34d399;
+  --accent-soft: rgba(16, 185, 129, 0.16);
+  --accent-text: #6ee7b7;
+  --ink-strong: #ecfdf5;
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 16px 38px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 28px 64px rgba(0, 0, 0, 0.65);
+  --ring-focus: 0 0 0 3px rgba(16, 185, 129, 0.4);
+}
