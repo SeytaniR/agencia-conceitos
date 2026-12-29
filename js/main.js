@@ -68,7 +68,7 @@ async function bootstrap() {
       if (brandViewEl) brandViewEl.hidden = false;
       const brand = data.brands[viewKey];
       document.title = `${brand.name} — Conceito ${brand.number} · Redesign Web`;
-      renderBrandLanding(brand, data.caseStudy, getTheme());
+      renderBrandLanding(brand, data.caseStudy, getTheme(), data.segments);
     }
 
     if (updateHash) {
@@ -79,7 +79,7 @@ async function bootstrap() {
 
   initTheme((newTheme) => {
     if (data && activeView !== "comparar") {
-      renderBrandLanding(data.brands[activeView], data.caseStudy, newTheme);
+      renderBrandLanding(data.brands[activeView], data.caseStudy, newTheme, data.segments);
     }
   });
   initMobileDrawer();

@@ -379,6 +379,92 @@
   line-height: 1.35;
 }
 
+/* ---------- Segmentos que atendemos ---------- */
+.segments-strip {
+  padding-block: clamp(1.75rem, 3.2vw, 2.5rem);
+  background-color: var(--bg-subtle);
+  border-bottom: 1px solid var(--divider);
+}
+
+.segments-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem 1.25rem;
+  margin-bottom: 1.15rem;
+}
+
+.segments-sub {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.segments-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .segments-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .segments-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+.segment-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: border-color var(--t-fast), transform var(--t-fast);
+}
+
+.segment-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+}
+
+.segment-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  background-color: var(--accent-soft);
+  color: var(--accent-text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.segment-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.segment-title {
+  font-family: var(--font-body);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.25;
+}
+
+.segment-hint {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+
 /* ---------- Exemplo Antes & Depois ---------- */
 .case-layout {
   display: grid;

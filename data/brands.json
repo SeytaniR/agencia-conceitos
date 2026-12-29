@@ -1,4 +1,12 @@
 {
+  "segments": [
+    { "icon": "car", "title": "Revendas de Veículos", "hint": "Estoque, filtros e simulador" },
+    { "icon": "health", "title": "Clínicas e Saúde", "hint": "Especialidades e agendamento" },
+    { "icon": "food", "title": "Restaurantes", "hint": "Cardápio ágil e reservas" },
+    { "icon": "wrench", "title": "Oficinas e Auto Centers", "hint": "Serviços e orçamento rápido" },
+    { "icon": "home", "title": "Imobiliárias", "hint": "Catálogo de imóveis e visitas" },
+    { "icon": "briefcase", "title": "Escritórios e Serviços", "hint": "Autoridade e contato direto" }
+  ],
   "caseStudy": {
     "badge": "Antes & Depois",
     "client": "Exemplo Demonstrativo",
